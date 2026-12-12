@@ -1,0 +1,23 @@
+# Validates the CPSM study lab on every push that touches cpsm/.
+name: CPSM study lab check
+on:
+  push:
+    paths: ["cpsm/**", ".github/workflows/cpsm-check.yml"]
+  pull_request:
+    paths: ["cpsm/**"]
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: cpsm
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: "20" }
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - name: Validate content (ids, answer keys, blueprint quotas, math tools)
+        run: node tools/check_data.js | tee check.log && tail -1 check.log | grep -qx OK
+      - name: Built page matches source
+        run: python3 build.py && git diff --exit-code dist/index.html

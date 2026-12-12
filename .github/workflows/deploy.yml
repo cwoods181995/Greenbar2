@@ -48,6 +48,13 @@ jobs:
           touch dist/.nojekyll
           ls -la dist dist/jl
 
+      - name: Add the CPSM study lab (served at /cpsm/)
+        run: |
+          if [ -f cpsm/dist/index.html ]; then
+            mkdir -p dist/cpsm
+            cp cpsm/dist/index.html dist/cpsm/index.html
+          fi
+
       - uses: actions/configure-pages@v5
 
       - uses: actions/upload-pages-artifact@v3

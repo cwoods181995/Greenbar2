@@ -1,0 +1,202 @@
+// Section A — Sourcing. Original text for this project (CC BY-SA 4.0).
+CPSM.lessons = CPSM.lessons || [];
+CPSM.lessons.push(
+{ id: "A1", sec: "A", tasks: ["1-A-1", "1-A-2", "1-A-9"], mins: 14,
+  title: "The sourcing process and stakeholder needs",
+  goal: "Know the steps of strategic sourcing, how a need becomes a specification, and how make-or-buy is decided.",
+  blocks: [
+  ["p", "**Supply management** is the whole job of identifying, acquiring and managing the resources an organization needs, from strategy through to payment and disposal. **Purchasing** is the narrower, transactional part (raising and placing orders). **Procurement** sits between the two. The exam uses \"supply management\" as the umbrella term, so read every question as if you are the strategic owner of the spend, not the order-placer."],
+  ["h", "The strategic sourcing process"],
+  ["p", "Different textbooks number the steps differently, but the logic is always the same. Expect questions that ask what comes *next* or what was *skipped*."],
+  ["ol", [
+    "**Identify the need** with stakeholders: what problem are they solving, by when, at what volume?",
+    "**Profile the spend and the market:** how much do we spend now, with whom, and how competitive is the supply market?",
+    "**Set the sourcing strategy:** compete it, negotiate with one supplier, consolidate, partner, or make it in-house.",
+    "**Solicit and evaluate:** RFI, RFQ or RFP, then score the offers.",
+    "**Negotiate and select.**",
+    "**Contract and implement:** award, onboard the supplier, set up ordering.",
+    "**Manage and improve:** measure performance and feed lessons into the next cycle."]],
+  ["p", "The process is a loop. The last step's data (performance, spend, market change) becomes the first step's input for the next cycle."],
+  ["h", "Turning a need into a specification"],
+  ["p", "A specification tells suppliers exactly what will satisfy the need. The type you choose controls how much competition and innovation you allow."],
+  ["table", ["Specification type", "What it says", "Use when"], [
+    ["Design (technical)", "Exact dimensions, materials, drawings", "You own the design and need interchangeability; buyer carries design risk"],
+    ["Performance (functional)", "What it must do, not how", "You want supplier innovation; supplier carries design risk"],
+    ["Brand name or equal", "A named product, or one proven equivalent", "Fast and simple, but can limit competition"],
+    ["Commercial or industry standard", "Meets a published standard (ASTM, IPC, ISO)", "Mature, widely made items"],
+    ["Sample", "Matches a physical sample", "Appearance or feel matters and is hard to describe"],
+    ["Statement of work (SOW)", "Tasks, deliverables, schedule for a service", "Services; can be performance-based (outcomes) or prescriptive (tasks)"]]],
+  ["trap", "A performance specification shifts design responsibility to the supplier. If a question asks how to encourage supplier innovation or widen the supplier pool, the answer is usually to move from a design spec to a performance spec."],
+  ["h", "Is the request feasible?"],
+  ["p", "Before sourcing, test the internal customer's request: Is it funded and approved? Is the timeline realistic for this market's lead times? Does an existing contract already cover it? Is the spec over-engineered (\"gold-plated\")? Can it be met without breaking policy or law? Supply management's job is to challenge requirements constructively, not just to process them."],
+  ["h", "Make or buy (insource vs outsource)"],
+  ["p", "Make-or-buy compares the full cost and strategic effect of doing something internally against buying it. It is not just a unit-price comparison."],
+  ["ul", [
+    "**Reasons to make:** it is a core competency or protects IP; quality or schedule control is critical; you have idle capacity; no reliable supplier exists.",
+    "**Reasons to buy:** a supplier has scale, expertise or technology you lack; you want to turn fixed cost into variable cost; you need capacity flexibility; capital is better spent elsewhere.",
+    "**Costs to include on the make side:** materials, direct labor, variable overhead, any *avoidable* fixed cost, capital investment, and opportunity cost of the capacity.",
+    "**Costs to include on the buy side:** price, freight, duties, inspection, inventory carrying cost, supplier management, transition and exit costs."]],
+  ["trap", "Fixed overhead that continues whether you make or buy (a sunk or unavoidable cost) is **not** relevant to the decision. Only costs that change between the options count."],
+  ["ex", "Worked example: relevant cost", "In-house unit cost shows $12.00: material $5, labor $3, variable overhead $1, allocated fixed overhead $3.\nIf you buy, the fixed overhead stays (the building and supervisors remain).\nRelevant make cost = 5 + 3 + 1 = $9.00.\nA supplier quote of $10.50 looks cheaper than $12 but is actually $1.50 more expensive than making.\nIf buying would let you eliminate $1.50 of that fixed overhead, the comparison becomes $10.50 vs $10.50."],
+  ["kestrel", "Kestrel's engineers ask you to source a custom harness \"exactly like the drawing.\" You notice the drawing calls out one connector brand. Before going to market, you ask whether a form-fit-function equivalent would be acceptable. That turns a sole-source buy into a competitive one."],
+  ["terms", [
+    ["Supply management", "The full set of activities to identify, acquire and manage the resources an organization needs, from strategy through payment and disposal."],
+    ["Performance specification", "A spec that states required outcomes and functions, leaving design choices to the supplier."],
+    ["Design specification", "A spec that states exact dimensions, materials and methods; the buyer owns design risk."],
+    ["Statement of work (SOW)", "A document describing the tasks, deliverables, standards and schedule for a service."],
+    ["Make-or-buy analysis", "A comparison of the relevant costs and strategic effects of producing internally versus buying externally."],
+    ["Relevant cost", "A cost that differs between the options being compared; sunk and unavoidable costs are excluded."]]],
+  ["src", [["Introduction to Supply Chain Management (open textbook, CC BY-NC)", "https://uark.pressbooks.pub/introscm"]]]
+]},
+
+{ id: "A2", sec: "A", tasks: ["1-A-3", "1-A-6", "1-A-12"], mins: 15,
+  title: "Supply market analysis and market intelligence",
+  goal: "Read a supply market's structure and use market data to choose a sourcing strategy.",
+  blocks: [
+  ["p", "You cannot pick a strategy without knowing who holds power in the market. Market intelligence is the habit of collecting and using facts about suppliers, prices, capacity and risk *before* you decide."],
+  ["h", "Market structures"],
+  ["table", ["Structure", "Features", "Buyer implication"], [
+    ["Perfect competition", "Many sellers, identical products", "Price set by the market; use competition and spot buying"],
+    ["Monopolistic competition", "Many sellers, differentiated products", "Compete on value; brands create some pricing power"],
+    ["Oligopoly", "Few large sellers; prices tend to move together", "Hard to win on price alone; look for long-term deals, alternate specs"],
+    ["Monopoly", "One seller", "Sole source; manage the relationship, seek substitutes over time"],
+    ["Monopsony", "One buyer, many sellers", "Buyer holds the power"]]],
+  ["h", "Tools for analyzing a market"],
+  ["ul", [
+    "**Porter's Five Forces:** supplier power, buyer power, threat of new entrants, threat of substitutes, and rivalry. Strong supplier power plus few substitutes means you have little leverage.",
+    "**PESTLE:** Political, Economic, Social, Technological, Legal and Environmental factors (tariffs, inflation, labor, new tech, regulation, climate).",
+    "**SWOT:** your organization's or a supplier's Strengths, Weaknesses, Opportunities and Threats.",
+    "**Supplier preferencing (Steele & Court):** how attractive *your* business is to the supplier, based on your spend value and how appealing your account is. Suppliers see a buyer as *core*, *development*, *exploitable* or *nuisance*. If you are a nuisance account, you will get poor service no matter how hard you push."]],
+  ["h", "Sources of market intelligence"],
+  ["ul", [
+    "**Economic indicators:** ISM's monthly Manufacturing PMI (formerly the Report On Business; a reading above 50 signals manufacturing expansion), the U.S. Producer Price Index (PPI) from BLS, commodity exchanges such as the LME for copper.",
+    "**Supplier data:** annual reports, credit reports, site visits, RFIs, trade shows, industry associations.",
+    "**Internal data:** spend history, quality and delivery records, engineering roadmaps.",
+    "**Analysts and news:** capacity changes, mergers, plant closures, tariff actions."]],
+  ["h", "Sourcing strategy options"],
+  ["table", ["Strategy", "Meaning", "Trade-off"], [
+    ["Sole source", "Only one supplier *exists* (patent, unique capability)", "No choice; high risk"],
+    ["Single source", "Many exist; you *choose* one", "Leverage and partnership vs. dependence"],
+    ["Dual source", "Two suppliers split the volume", "Continuity and competition vs. less leverage per supplier"],
+    ["Multiple sourcing", "Several suppliers", "Competition and resilience vs. admin cost and weaker relationships"]]],
+  ["trap", "Sole and single are not synonyms. **Sole** source is a market condition (only one supplier can do it). **Single** source is a buyer's choice. Exam stems love this distinction."],
+  ["h", "Domestic vs. global and distributor vs. manufacturer"],
+  ["p", "Global sources may lower unit price but add freight, duties, longer lead times, currency risk and inventory. Distributors add margin but bring small-lot availability, stocking and credit. OEM-direct buys suit high volume. Judge every option on total cost and risk, not price."],
+  ["kestrel", "Copper is roughly a third of the cost of Kestrel's cable assemblies. Watching LME copper and the PPI for wire and cable lets you predict supplier price-increase letters months before they arrive. You go into the conversation with your own numbers."],
+  ["terms", [
+    ["Market intelligence", "Systematic collection and use of information on supply markets, suppliers, prices and risks to inform decisions."],
+    ["Porter's Five Forces", "A model of industry competitiveness: supplier power, buyer power, new entrants, substitutes and rivalry."],
+    ["PESTLE", "A scan of Political, Economic, Social, Technological, Legal and Environmental factors."],
+    ["Supplier preferencing", "A model of how attractive a buyer's account is to a supplier: core, development, exploitable or nuisance."],
+    ["Sole source", "A situation where only one supplier is able to provide the item."],
+    ["Single source", "A deliberate choice to use one supplier when others are available."],
+    ["Oligopoly", "A market dominated by a few sellers whose prices tend to move together."],
+    ["PMI (Purchasing Managers' Index)", "ISM's monthly composite manufacturing index; above 50 indicates expansion, below 50 contraction."]]],
+  ["src", [["ISM PMI Reports (public monthly release)", "https://www.ismworld.org/supply-management-news-and-reports/reports/ism-pmi-reports/"], ["BLS Producer Price Index", "https://www.bls.gov/ppi/"]]]
+]},
+
+{ id: "A3", sec: "A", tasks: ["1-A-4"], mins: 10,
+  title: "Sourcing risk and mitigation",
+  goal: "Identify, rate and mitigate risk in a sourcing decision.",
+  blocks: [
+  ["p", "Every sourcing decision trades cost against risk. The Core exam tests risk at the *sourcing-decision* level (which supplier, where, how many). The Leadership exam goes deeper into enterprise risk programs."],
+  ["h", "The risk management cycle"],
+  ["ol", ["**Identify** risks (supplier, market, geographic, regulatory, financial, quality, cyber).", "**Assess** likelihood and impact; plot them on a heat map.", "**Respond** with one of four strategies.", "**Monitor** with indicators and triggers, then review."]],
+  ["table", ["Response", "Meaning", "Sourcing example"], [
+    ["Avoid", "Remove the activity causing the risk", "Do not source from a region under sanctions"],
+    ["Transfer (share)", "Move the consequence to another party", "Insurance, indemnity clause, supplier-held consignment stock"],
+    ["Mitigate (reduce)", "Lower likelihood or impact", "Qualify a second source, safety stock, supplier audits"],
+    ["Accept", "Live with it, often with a contingency plan", "Low-value, low-impact items"]]],
+  ["ul", [
+    "**Risk score** = likelihood × impact. Use it to rank, not as a precise number.",
+    "**Risk appetite or tolerance** is how much risk leadership will accept; mitigation must cost less than the exposure it removes.",
+    "**Common mitigations:** dual sourcing, geographic diversification (\"China plus one\", nearshoring), safety stock, long-term agreements with capacity reservation, financial monitoring, escrow for software, alternate approved materials.",
+    "**Tariffs and trade:** country-of-origin rules, duty drawback, free trade agreements (USMCA) and foreign trade zones all change landed cost."]],
+  ["trap", "Dual sourcing reduces continuity risk but usually *raises* unit cost and lowers leverage. If a question asks for the response that keeps cost lowest, the answer is rarely \"add a supplier\"."],
+  ["kestrel", "A flow sensor element comes from one plant in a typhoon zone. You keep the supplier (sole source, patented die) but negotiate a 10-week consignment buffer held at your site. The financial burden is shared and the impact is mitigated."],
+  ["terms", [
+    ["Risk heat map", "A grid plotting risks by likelihood and impact to prioritize responses."],
+    ["Risk transfer", "Shifting the financial consequence of a risk to another party, e.g., insurance or indemnity."],
+    ["Nearshoring", "Moving supply closer to the point of use, often to a neighboring country, to cut lead time and risk."],
+    ["Risk appetite", "The amount and type of risk an organization is willing to accept in pursuit of its goals."]]]
+]},
+
+{ id: "A4", sec: "A", tasks: ["1-A-5", "1-A-10", "1-A-11"], mins: 18,
+  title: "Buying methods, solicitations and bid evaluation",
+  goal: "Pick the right buying method and solicitation, then evaluate offers on best value.",
+  blocks: [
+  ["h", "Choosing the buying method"],
+  ["p", "Match the method to the item's value, frequency and risk. Expensive processes on cheap, routine items waste money."],
+  ["table", ["Method", "Best for"], [
+    ["Purchasing card (P-card)", "Low-value, high-frequency, non-inventory buys; cuts PO and invoice cost"],
+    ["Spot purchase / single PO", "One-time needs"],
+    ["Blanket (open) order", "Repetitive buys of the same items over a period, with releases against it"],
+    ["Systems contract", "Large catalogs of MRO items, often with a distributor; users order directly"],
+    ["Consortium / GPO", "Pooling volume with other buyers"],
+    ["E-catalog / punch-out", "Pre-negotiated items in an e-procurement system"],
+    ["Long-term agreement", "Strategic, high-value items needing capacity commitment"]]],
+  ["h", "Solicitation documents"],
+  ["table", ["Document", "Purpose", "Decision basis"], [
+    ["RFI (request for information)", "Learn about the market and qualify suppliers; not binding", "Shortlisting"],
+    ["RFQ (request for quotation)", "Price for a clearly defined item", "Usually lowest price from a responsive, responsible bidder"],
+    ["RFP (request for proposal)", "Solutions to a complex need; price is one factor", "Weighted evaluation, best value; negotiation allowed"],
+    ["IFB / sealed bid", "Formal, often public-sector; bids opened together", "Lowest responsive, responsible bid; little negotiation"],
+    ["Two-step bidding", "Step 1 technical proposals without price; step 2 priced bids from those that qualified", "Technical first, then price"]]],
+  ["ul", [
+    "A **responsive** bid conforms to the solicitation's essential requirements. A **responsible** bidder has the capability, capacity, integrity and finances to perform.",
+    "Every solicitation should state the scope, specs, quantities, delivery, terms and conditions, evaluation criteria, submission deadline and point of contact.",
+    "Give all bidders the same information at the same time. Answer one bidder's question by sending the answer to all, through an addendum.",
+    "**Reverse auctions** (e-auctions) work when the spec is clear, there are enough qualified suppliers, and price is the main differentiator. They damage relationships when used on strategic, collaborative categories."]],
+  ["h", "Evaluating offers"],
+  ["p", "Best value is the offer that gives the greatest overall benefit, not the lowest price. The standard tool is a **weighted-point (weighted scoring) model**: set criteria and weights *before* opening offers, score each offer, multiply by the weights, and add up."],
+  ["ex", "Worked example: weighted scoring", "Criteria and weights: Price 40%, Quality 30%, Delivery 20%, Service 10%.\nSupplier X scores (out of 10): 9, 6, 7, 8 → 0.4×9 + 0.3×6 + 0.2×7 + 0.1×8 = 3.6 + 1.8 + 1.4 + 0.8 = 7.6\nSupplier Y scores: 7, 9, 8, 7 → 2.8 + 2.7 + 1.6 + 0.7 = 7.8\nY wins on best value even though X has the better price score."],
+  ["ul", [
+    "**Total cost of ownership (TCO)** adds acquisition, operating, maintenance, quality and disposal costs to the price.",
+    "**Landed cost** is price plus freight, insurance, duties, brokerage and handling to your door.",
+    "**Debrief** unsuccessful bidders on their own scores only; never reveal a competitor's pricing."]],
+  ["trap", "Criteria and weights must be fixed before proposals are opened. Changing weights after seeing the bids is an ethics and fairness failure, and a favorite wrong answer."],
+  ["terms", [
+    ["RFI", "Request for information: a non-binding inquiry to learn about suppliers and the market."],
+    ["RFQ", "Request for quotation: asks for price on a clearly specified item."],
+    ["RFP", "Request for proposal: asks for solutions to a complex need, evaluated on multiple weighted criteria."],
+    ["Responsive bid", "A bid that conforms to all essential requirements of the solicitation."],
+    ["Responsible bidder", "A bidder with the capability, capacity, finances and integrity to perform."],
+    ["Two-step bidding", "Unpriced technical proposals first, then priced bids from those found acceptable."],
+    ["Blanket order", "A purchase order covering repeated purchases over a period; deliveries are released against it."],
+    ["Systems contract", "A long-term agreement, usually with a distributor, letting users order catalog items directly."],
+    ["Weighted scoring model", "An evaluation that scores offers on criteria multiplied by pre-set weights."],
+    ["Landed cost", "Price plus all costs to get goods to the buyer's location: freight, insurance, duty, brokerage, handling."],
+    ["Reverse auction", "An online event where suppliers bid prices down; suits clear specs and competitive markets."]]]
+]},
+
+{ id: "A5", sec: "A", tasks: ["1-A-7", "1-A-8"], mins: 11,
+  title: "Technology and spend leverage",
+  goal: "Know the supply management technology stack and the levers that increase buying power.",
+  blocks: [
+  ["h", "The technology stack"],
+  ["ul", [
+    "**Source-to-contract (S2C):** spend analytics, e-sourcing (RFx and auctions), supplier management, contract lifecycle management (CLM).",
+    "**Procure-to-pay (P2P):** requisition, approval, PO, receipt, invoice matching, payment. It usually runs in the ERP (for example SAP) or a suite connected to it.",
+    "**EDI and supplier portals** exchange orders, advance ship notices and invoices electronically.",
+    "**Automation and AI:** robotic process automation for repetitive tasks, machine learning for spend classification, generative AI for drafting and summarizing contracts, predictive analytics for risk and demand. Data quality still determines the result.",
+    "**Blockchain and IoT:** traceability and condition monitoring; useful but still niche."]],
+  ["p", "Adopting technology is a change-management project. Define the process first, clean the master data, then automate. Automating a bad process makes bad results faster."],
+  ["h", "Levers that increase leverage"],
+  ["ul", [
+    "**Consolidation:** fewer suppliers, more volume each.",
+    "**Aggregation:** combine demand across sites or business units into one contract.",
+    "**Standardization:** fewer part numbers and specs, so volumes combine.",
+    "**Longer commitments:** multi-year terms in exchange for price or capacity.",
+    "**Cooperative purchasing:** group purchasing organizations and consortia.",
+    "**Bundling:** combining categories so a supplier bids on a bigger package (watch for lost competition in each piece)."]],
+  ["trap", "Leverage means volume concentration that makes you more attractive. It is not the same as coercion. On the exam, \"leverage spend\" answers involve aggregation, standardization and consolidation, never threats."],
+  ["kestrel", "You find 140 near-identical shielded cable assemblies across three product lines. Engineering agrees to standardize on 22 part numbers. That lets you go to market with a volume three suppliers want to compete for."],
+  ["terms", [
+    ["Procure-to-pay (P2P)", "The transactional process from requisition through PO, receipt, invoice and payment."],
+    ["Source-to-contract (S2C)", "The strategic process from spend analysis through sourcing to an executed contract."],
+    ["Contract lifecycle management (CLM)", "Software and process for authoring, approving, storing and tracking contracts and obligations."],
+    ["EDI", "Electronic data interchange: standardized computer-to-computer exchange of business documents."],
+    ["Spend aggregation", "Combining demand across units or sites to gain volume leverage."],
+    ["Group purchasing organization (GPO)", "An entity that pools purchases of many members to obtain better terms."]]]
+]}
+);
