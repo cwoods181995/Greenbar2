@@ -48,12 +48,15 @@ jobs:
           touch dist/.nojekyll
           ls -la dist dist/jl
 
-      - name: Add the CPSM study lab (served at /cpsm/)
+      - name: Redirect the old CPSM study lab address to its own repo
         run: |
-          if [ -f cpsm/dist/index.html ]; then
-            mkdir -p dist/cpsm
-            cp cpsm/dist/index.html dist/cpsm/index.html
-          fi
+          mkdir -p dist/cpsm
+          cat > dist/cpsm/index.html <<'HTML'
+          <!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><title>Blueprint: CPSM study lab has moved</title>
+          <meta http-equiv="refresh" content="0; url=https://cwoods181995.github.io/CPSM-repo/">
+          <link rel="canonical" href="https://cwoods181995.github.io/CPSM-repo/"></head>
+          <body><p>The CPSM study lab has moved to <a href="https://cwoods181995.github.io/CPSM-repo/">cwoods181995.github.io/CPSM-repo</a>.</p></body></html>
+          HTML
 
       - uses: actions/configure-pages@v5
 
